@@ -39,5 +39,3 @@ textblob
 pandas
 matplotlib
 
-
-If you want this even shorter or formatted differently, tell me.
